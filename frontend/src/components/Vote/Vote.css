@@ -1,0 +1,50 @@
+.vote-container {
+    max-width: 500px;
+    margin: 60px auto;
+    padding: 30px;
+    background-color: #f9f9f9;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    font-family: 'Segoe UI', sans-serif;
+    text-align: center;
+}
+
+.vote-container h2 {
+    margin-bottom: 10px;
+}
+
+.vote-container p {
+    margin: 10px 0;
+}
+
+.candidate-option {
+    display: block;
+    text-align: left;
+    margin: 10px 0;
+    font-size: 16px;
+}
+
+.vote-btn {
+    margin-top: 20px;
+    padding: 12px;
+    background-color: #007bff;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.vote-btn:hover {
+    background-color: #0056b3;
+}
+
+.message {
+    color: green;
+    margin-top: 15px;
+}
+
+.info {
+    color: #dc3545;
+    font-weight: bold;
+}
